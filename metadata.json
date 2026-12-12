@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Finance Academy",
+  "description": "A rigorous 180-day university-level interactive financial mastery programme covering global economics, banking, stock markets, forex, cryptocurrency, real estate, derivatives, and quantitative Python engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
